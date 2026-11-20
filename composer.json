@@ -1,12 +1,12 @@
 {
     "name": "sendlyst/sendlyst-php",
     "description": "Framework-agnostic PHP SDK for pushing events and syncing contacts into a Sendlyst workspace.",
-    "version": "0.4.0",
+    "version": "0.4.1",
     "type": "library",
     "license": "MIT",
     "keywords": ["sendlyst", "sdk", "analytics", "customer-engagement"],
     "require": {
-        "php": "^8.3",
+        "php": "^8.2",
         "ext-curl": "*",
         "ext-json": "*"
     },

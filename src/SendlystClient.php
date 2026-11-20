@@ -34,7 +34,7 @@ use Sendlyst\Resources\Events;
  */
 class SendlystClient
 {
-    public const VERSION = '0.4.0';
+    public const VERSION = '0.4.1';
 
     private readonly Transport $transport;
 
